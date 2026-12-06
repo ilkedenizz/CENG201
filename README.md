@@ -15,7 +15,8 @@ Türk Hava Kurumu Üniversitesi Bilgisayar Mühendisliği **CENG 201** dersi kap
 | **Lab 04** | `Java` | [Koda Git](https://github.com/ilkedenizz/CENG201_Lab4) | ✅ Tamamlandı |
 | **Lab 05** | `Java` | [Koda Git](https://github.com/ilkedenizz/CENG201_Lab5) | ✅ Tamamlandı |
 | **Lab 06** | `Java` | [Koda Git](https://github.com/ilkedenizz/CENG201_Lab6) | ✅ Tamamlandı |
-| **Lab 07** | *Gelecek hafta eklenecek...* | - | ⏳ Bekliyor |
+| **Lab 07** | `Java` | [Koda Git](https://github.com/ilkedenizz/CENG201_Lab7) | ✅ Tamamlandı |
+| **Lab 08** | *Gelecek hafta eklenecek...* | - | ⏳ Bekliyor |
 
 ---
 
